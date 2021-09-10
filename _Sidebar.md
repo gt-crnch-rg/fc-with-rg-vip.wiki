@@ -7,7 +7,7 @@
 
 ## Development Resources
 * [Code Documentation](https://github.gatech.edu/crnch-rg/vip-rg/wiki/%5BDevelopment%5D-Code-Documentation-Strategies)
-* [Minimal Reproducible Examples]([Development]-Minimal-Reproducible-Examples)
+* [Minimal Reproducible Examples](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Minimal-Reproducible-Examples.md)
 * [C++ Resources]([Students]-Resources-for-Learning-C-Plus-Plus)
 * [VIP-specific Hardware]([Development]-VIP-Hardware)
 
