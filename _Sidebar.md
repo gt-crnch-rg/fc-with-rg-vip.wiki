@@ -1,1 +1,29 @@
-TBD
+
+## Linux Resources
+* [SSH and Using SSH Keys](https://github.gatech.edu/crnch-rg/rogues-docs/wiki/%5BMiscellaneous%5D-SSH-keys-and-Using-SSH)
+* [General Linux FAQs]([Miscellaneous]-General-Linux-FAQs)
+* [Git General Usage](%5BMiscellaneous%5D-Git---basic-usage)
+* [Git Development Flow](%5BMiscellaneous%5D-Git-Development-Flow)
+
+## Development Resources
+* [Code Documentation](https://github.gatech.edu/crnch-rg/vip-rg/wiki/%5BDevelopment%5D-Code-Documentation-Strategies)
+* [Minimal Reproducible Examples]([Development]-Minimal-Reproducible-Examples)
+* [C++ Resources]([Students]-Resources-for-Learning-C-Plus-Plus)
+* [VIP-specific Hardware]([Development]-VIP-Hardware)
+
+## New Student Resources
+* [Current and Suggested Projects](%5BNew-Students%5D-Current-and-Suggested-Projects)
+* [Tips for Notebooks](%5BStudents%5D-Tips-for-VIP-Notebooks)
+* [GT Research Programs and Funding]([Students]-GT-Research-Funding)
+* [Asking Questions and Getting Help]([New-Students]-Asking-Questions-and-Getting-Help)
+
+## General Student Resources
+* [General Research Tips](%5BStudents%5D-General-Tips-for-Student-Research)
+* [Framing Research Problems]([Students]-Framing-Your-Research)
+* [Internships](%5BStudents%5D-Internship-Opportunities)
+* [Reading Papers]([Students]-Reading-Papers)
+* [Writing Papers](https://github.gatech.edu/crnch-rg/vip-rg/wiki/%5BStudents%5D-Writing-Papers)
+* [Presenting Your Work](%5BStudents%5D-Presenting-Your-Work)
+* [Presenting Via Video](%5BStudents%5D-Presenting-Via-Video)
+* [Creating Good Posters](%5BStudents%5D-Creating-Good-Posters)
+* [Library resources](%5BStudents%5D-Library-resources)
