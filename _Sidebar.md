@@ -1,7 +1,7 @@
 
 ## Linux Resources
 * [SSH and Using SSH Keys](https://github.gatech.edu/crnch-rg/rogues-docs/wiki/%5BMiscellaneous%5D-SSH-keys-and-Using-SSH)
-* [General Linux FAQs]([Miscellaneous]-General-Linux-FAQs)
+* [General Linux FAQs](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BMiscellaneous%5D-General-Linux-FAQs.md)
 * [Git General Usage](%5BMiscellaneous%5D-Git---basic-usage)
 * [Git Development Flow](%5BMiscellaneous%5D-Git-Development-Flow)
 
