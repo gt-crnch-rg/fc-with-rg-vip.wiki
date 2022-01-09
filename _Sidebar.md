@@ -22,12 +22,12 @@
 * [VIP-specific Hardware](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BNew%20Students%5D-VIP-Hardware.md)
 
 ## General Student Resources
-* [General Research Tips](%5BStudents%5D-General-Tips-for-Student-Research)
-* [Framing Research Problems]([Students]-Framing-Your-Research)
-* [Internships](%5BStudents%5D-Internship-Opportunities)
-* [Reading Papers]([Students]-Reading-Papers)
-* [Writing Papers](https://github.gatech.edu/crnch-rg/vip-rg/wiki/%5BStudents%5D-Writing-Papers)
-* [Presenting Your Work](%5BStudents%5D-Presenting-Your-Work)
-* [Presenting Via Video](%5BStudents%5D-Presenting-Via-Video)
-* [Creating Good Posters](%5BStudents%5D-Creating-Good-Posters)
-* [Library resources](%5BStudents%5D-Library-resources)
+* [General Research Tips](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-General-Research-Tips.md)
+* [Framing Research Problems](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-Framing-Research.md)
+* [Internships](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-Internship-Resources.md)
+* [Reading Papers](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-Reading-Papers.md)
+* [Writing Papers](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-Writing-Papers.md)
+* [Presenting Your Work](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/[Students]-Presenting-Your-Work.md)
+* [Presenting Via Video](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-Presenting-Via-Video.md)
+* [Creating Good Posters](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/students/%5BStudents%5D-Creating-Posters.md)
+
