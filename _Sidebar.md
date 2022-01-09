@@ -1,7 +1,8 @@
 
 ## Linux Resources
-* [SSH and Using SSH Keys](https://github.gatech.edu/crnch-rg/rogues-docs/wiki/%5BMiscellaneous%5D-SSH-keys-and-Using-SSH)
-* [General Linux FAQs](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BMiscellaneous%5D-General-Linux-FAQs.md)
+* [SSH and Using SSH Keys](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BLinux%5D-SSH-and-SSH-Keys.md)
+* [General Linux FAQs](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BLinux%5D-General-Linux-FAQs.md)
+* [Understanding Linux Paths](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BLinux%5D-Understanding-Paths.md)
 
 ## Development Resources
 * [Git General Usage](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Git-Basic-Usage.md)
