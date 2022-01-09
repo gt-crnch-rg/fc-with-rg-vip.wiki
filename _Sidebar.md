@@ -9,7 +9,7 @@
 * [Git Development Flow](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Git-Development-Flow.md)
 * [Code Documentation](https://github.gatech.edu/crnch-rg/vip-rg/wiki/%5BDevelopment%5D-Code-Documentation-Strategies)
 * [Minimal Reproducible Examples](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Minimal-Reproducible-Examples.md)
-* [C++ Resources]([Students]-Resources-for-Learning-C-Plus-Plus)
+* [C++ Resources](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Resources-C-Plus-Plus.md)
 * [VIP-specific Hardware]([Development]-VIP-Hardware)
 
 ## New Student Resources
