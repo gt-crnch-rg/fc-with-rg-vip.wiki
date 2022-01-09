@@ -2,10 +2,10 @@
 ## Linux Resources
 * [SSH and Using SSH Keys](https://github.gatech.edu/crnch-rg/rogues-docs/wiki/%5BMiscellaneous%5D-SSH-keys-and-Using-SSH)
 * [General Linux FAQs](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BMiscellaneous%5D-General-Linux-FAQs.md)
-* [Git General Usage](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Git-Basic-Usage.md)
-* [Git Development Flow](%5BMiscellaneous%5D-Git-Development-Flow)
 
 ## Development Resources
+* [Git General Usage](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Git-Basic-Usage.md)
+* [Git Development Flow](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Git-Development-Flow.md)
 * [Code Documentation](https://github.gatech.edu/crnch-rg/vip-rg/wiki/%5BDevelopment%5D-Code-Documentation-Strategies)
 * [Minimal Reproducible Examples](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/%5BDevelopment%5D-Minimal-Reproducible-Examples.md)
 * [C++ Resources]([Students]-Resources-for-Learning-C-Plus-Plus)
