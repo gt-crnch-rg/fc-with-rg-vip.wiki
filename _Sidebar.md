@@ -9,7 +9,7 @@
 * [Git Development Flow](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Git-Development-Flow.md)
 * [Code Documentation](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Code-Documentation.md)
 * [Minimal Reproducible Examples](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Minimal-Reproducible-Examples.md)
-* [C++ Resources](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/development/%5BDevelopment%5D-Resources-C-Plus-Plus.md)
+* [C++ Resources](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Resources-C-Plus-Plus.md)
 
 ## Research Project Suggestions
 * [Current and Suggested Projects](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BNew%20Students%5D%20Current%20and%20Suggested%20Projects.md)
