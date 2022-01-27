@@ -14,6 +14,8 @@
 ## Research Project Suggestions
 * [Current and Suggested Projects](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BNew%20Students%5D%20Current%20and%20Suggested%20Projects.md)
 * [Nengo Neuromorphic Backends](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BResearch%20Ideas%5D%20Nengo%20Neuromorphic%20Backends.md)
+* [Near-memory Getting Started Resources](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BNew%20Students%5D%20Near-memory%20Getting%20Started.md)
+* [Reconfig Getting Started Resources](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BNew%20Students%5D%20Reconfig%20Getting%20Started.md)
 
 ## New Student Resources
 * [Tips for Notebooks](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/new-vip-students/%5BNew%20Students%5D-VIP-Notebook-Tips.md)
