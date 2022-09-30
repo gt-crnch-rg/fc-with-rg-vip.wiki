@@ -7,6 +7,7 @@
 ## Development Resources
 * [Git General Usage](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Git-Basic-Usage.md)
 * [Git Development Flow](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Git-Development-Flow.md)
+* [Using Git Projects and Issues](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Git-Projects-Issues.md)
 * [Code Documentation](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Code-Documentation.md)
 * [Minimal Reproducible Examples](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Minimal-Reproducible-Examples.md)
 * [C++ Resources](https://github.com/gt-crnch-rg/fc-with-rg-vip/blob/main/docs/development/%5BDevelopment%5D-Resources-C-Plus-Plus.md)
